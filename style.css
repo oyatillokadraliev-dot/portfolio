@@ -901,3 +901,14 @@ input:focus { outline: none; border-color: var(--ink); box-shadow: none; }
     .process-step { gap: 16px; }
     .section-title { font-size: 28px; }
 }
+/* поднять первый экран */
+.hero {
+    padding-top: 100px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    align-items: flex-start !important;
+}
+.hero .hero-container {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
